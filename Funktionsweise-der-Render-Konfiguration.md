@@ -15,6 +15,8 @@
 
 ## Attributes
 
+* Configuration attributes are found in the static messages `defaultConfiguration` and `alternativeConfiguration`.
+
 | Attribute | Type | Required | Example | Note |
 |--- |--- |--- |--- |--- |
 | visible | Boolean | yes | `true` | |
