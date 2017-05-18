@@ -17,7 +17,7 @@
 
 | Message | Description | Return type |
 |--- |--- |--- |
-| `applyTo: anElement` | Adds all attributes stored in the Subclass to `aRenderObject`. Uses filter block to distinguish between different types of the `OSMDataObject` of the `OSMRenderObject` - rule is applied, only if object is of a certain type.| self |
+| `applyTo: anElement` | Adds all attributes stored in the Subclass to `aRenderObject`. Uses filter block to distinguish between different types of the `OSMDataObject` of the `OSMRenderObject` - rule is applied, only if object is of a certain type.| `self` |
 | `attributesFor: aRenderObject` | SubclassResponsibility. Uses as a getter for all attributes stored in the Subclass. | `aDictionary` |
 
 * Accessor methods and `initialize` method are not listed.
