@@ -3,6 +3,8 @@
 * I am a collection of `OSMRenderConfigurationRule`'s.
 * I am used to hold all `OSMRenderConfigurationRule`'s, that together define the appearance of a map.
 
+## Messages
+
 | Message | Description | Return types |
 |--- |--- |--- |
 | `add: aRule` | Adds a object of `OSMRenderConfigurationRule` class to the instance variable `rules` (`OrderedCollection`). | `self` |
@@ -11,9 +13,22 @@
 
 * Accessor methods and `initialize` method are not listed.
 
+## Attributes
+
+| Attribute | Type | Required | Example | Note |
+|--- |--- |--- |--- |--- |
+| visible | Boolean | yes | `true` | |
+| color| | yes | `Color yellow lighter.` | Use `Color`class |
+| fillColor| | no | `Color darkGray.` | Use `Color`class |
+| borderWidth | Integer	| yes | `2` | |
+| minZoom | Integer | no | `15` | |
+| maxZoom | Integer | no | `16` | |
+
 # OSMRenderConfigurationRule
 
 * I am the abstract superclass of the rules that define the appearance of a `OSMRenderObject`. 
+
+## Messages
 
 | Message | Description | Return type |
 |--- |--- |--- |
@@ -30,12 +45,3 @@
 ## OSMStaticRule
 
 * I am a `OSMRenderConfigurationRule`, that always applies the same attributes to a `OSMRenderObject`.
-
-| Attribute | Type | Required | Example | Note |
-|--- |--- |--- |--- |--- |
-| visible | Boolean | yes | `true` | |
-| color| | yes | `Color yellow lighter.` | Use `Color`class |
-| fillColor| | no | `Color darkGray.` | Use `Color`class |
-| borderWidth | Integer	| yes | `2` | |
-| minZoom | Integer | no | `15` | |
-| maxZoom | Integer | no | `16` | |
