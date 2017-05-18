@@ -3,11 +3,11 @@
 * I am a collection of `OSMRenderConfigurationRule`'s.
 * I am used to hold all `OSMRenderConfigurationRule`'s, that together define the appearance of a map.
 
-| Message | Description |
-|--- |--- |
-| `add: aRule` | Adds a object of `OSMRenderConfigurationRule` class to the instance variable `rules` (`OrderedCollection`). |
-| `applyTo: anElement` | Applies all `OSMRenderConfigurationRule`'s stored in the instance variable `rules` to an `OSMRenderObject`. |
-| `applyToAll: aCollection` |  Applies all `OSMRenderConfigurationRule`'s stored in the instance variable `rules` to all `OSMRenderObject`'s stored in `aCollection`. |
+| Message | Description | Return types |
+|--- |--- |--- |
+| `add: aRule` | Adds a object of `OSMRenderConfigurationRule` class to the instance variable `rules` (`OrderedCollection`). | `self` |
+| `applyTo: anElement` | Applies all `OSMRenderConfigurationRule`'s stored in the instance variable `rules` to an `OSMRenderObject`. | `self rules`
+| `applyToAll: aCollection` |  Applies all `OSMRenderConfigurationRule`'s stored in the instance variable `rules` to all `OSMRenderObject`'s stored in `aCollection`. | `self`|
 
 * Accessor methods and `initialize` method are not listed.
 
@@ -15,11 +15,10 @@
 
 * I am the abstract superclass of the rules that define the appearance of a `OSMRenderObject`. 
 
-| Message | Description |
-|--- |--- |
-| `add: aRule` | Adds a object of `OSMRenderConfigurationRule` class to the instance variable `rules` (`OrderedCollection`). |
-| `applyTo: anElement` | Applies **one** object of `OSMRenderConfigurationRule` class to an instance of `OSMRenderObject`. |
-| `applyToAll: aCollection` | Applies **multiple** objects of `OSMRenderConfigurationRule` class to an instance of `OSMRenderObject`. |
+| Message | Description | Return type |
+|--- |--- |--- |
+| `applyTo: anElement` | Adds all attributes stored in the Subclass to `aRenderObject`. Uses filter block to distinguish between different types of the `OSMDataObject` of the `OSMRenderObject` - rule is applied, only if object is of a certain type.| self |
+| `attributesFor: aRenderObject` | SubclassResponsibility. Uses as a getter for all attributes stored in the Subclass. | `aDictionary` |
 
 * Accessor methods and `initialize` method are not listed.
 
