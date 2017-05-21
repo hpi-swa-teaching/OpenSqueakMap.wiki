@@ -2,4 +2,4 @@ Welcome to the OpenSqueakMap wiki!
 
 ## Dokumentation
 
-* [[Doku|Funktionsweise der Render Konfiguration]]
+* [[Funktionsweise der Render Konfiguration|Funktionsweise der Render Konfiguration]]
